@@ -1,6 +1,8 @@
 # Create Navport
 
-![logo!](https://cdn.modrinth.com/data/73VEOVid/7b78b068237ee1e54560268b2182ece46f21a199.png)<br>
+![logo!](https://cdn.modrinth.com/data/73VEOVid/7b78b068237ee1e54560268b2182ece46f21a199.png)
+
+<a href='https://github.com/PS50YT/Create-Navport'>[![Nav API GitHub](https://img.shields.io/badge/CreateNavport-GitHub-black?style=for-the-badge&logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW8EAqEiKCkEgSo3B1FgaEFBhF16nzwRhqzqaorZuaPilXyVM4mN1KwvBK&s=10)](https://github.com/PS50YT/Create-Navport) <a href='https://www.curseforge.com/minecraft/mc-mods/create-navport'>[![Nav API GitHub](https://img.shields.io/badge/CreateNavport-Curseforge-orange?style=for-the-badge&logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW8EAqEiKCkEgSo3B1FgaEFBhF16nzwRhqzqaorZuaPilXyVM4mN1KwvBK&s=10)](https://www.curseforge.com/minecraft/mc-mods/create-navport)
 
 An unoficial port of Create Fabric and Create Fly mod making it available for Minecraft 1.21-1.21.1
 
@@ -28,3 +30,5 @@ Its key features include interactive components like mechanical presses, mixers,
 
 Original project: Create Fly<br>
 This project is based on Create Fly mod. All original Create Fly content remains credited to its original authors. This is an unofficial port and is not affiliated with or endorsed by the original Create FLy developers unless otherwise stated. The original Create Fly project is licensed under the CC0-1.0 license. The original license and copyright notices are included with this project where applicable.
+
+[![ad](https://cdn.modrinth.com/data/cached_images/29d5aa21466a7d05dba5d02393f09e250b7db1ad.jpeg)](https://url-shortener.curseforge.com/DKjpP)
